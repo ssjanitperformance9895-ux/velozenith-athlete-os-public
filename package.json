@@ -1,0 +1,10 @@
+{
+  "name": "velozenith-athlete-os",
+  "private": true,
+  "scripts": {
+    "design:check": "designmd lint DESIGN.md"
+  },
+  "devDependencies": {
+    "@google/design.md": "0.4.0"
+  }
+}

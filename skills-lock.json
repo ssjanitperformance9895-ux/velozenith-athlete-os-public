@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "skills": {
+    "design-md-validator": {
+      "source": "fabricioctelles/skills",
+      "commit": "c491efea06e200e847c416effb87e566d6face3b",
+      "sourceType": "github",
+      "skillPath": "skills/design-md-validator/SKILL.md",
+      "computedHash": "e357fda6c78e8862d6a0b4a7d74dff1fd86590232f6413f3cdb196146f1a1e8e"
+    }
+  }
+}
