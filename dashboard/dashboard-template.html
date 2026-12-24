@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Athlete OS</title>
+<style>
+:root{--green:#31563a;--dark:#183321;--gold:#c49a36;--rust:#a95638;--cream:#f3efe7;--paper:#fffefa;--ink:#18251c;--muted:#68736b;--line:#dce2dc;--soft:#edf2ed;--shadow:0 10px 30px rgba(24,51,33,.07)}*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:15px/1.5 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}.wrap{max-width:1180px;margin:auto;padding:28px 20px 44px}header{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:18px}h1{margin:0;font-size:22px;color:var(--green)}.eyebrow,.updated,.sub,.meta{font-size:12px;color:var(--muted)}.hero{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:24px;background:var(--green);color:white;border-radius:18px;padding:25px 28px;box-shadow:var(--shadow);margin-bottom:16px}.days{font-size:58px;font-weight:800;line-height:.9;min-width:84px}.hero-label{font-size:11px;text-transform:uppercase;letter-spacing:.1em;opacity:.75}.event{font-size:20px;font-weight:700}.hero .meta{color:white;opacity:.8}.phase{justify-self:end;text-align:right}.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}.card,.kpi{background:var(--paper);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}.kpi{padding:16px}.kpi-label{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}.kpi-value{font-size:28px;font-weight:750;line-height:1.1;margin-top:5px}.unit{font-size:13px;color:var(--muted);margin-left:4px}.kpi-note{font-size:11px;color:var(--muted);margin-top:6px}.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}.card{grid-column:span 6;padding:17px}.span12{grid-column:span 12}.span4{grid-column:span 4}.span8{grid-column:span 8}.card h2{font-size:14px;margin:0 0 2px}.card>.sub{margin-bottom:12px}.skillbar,.badges{display:flex;flex-wrap:wrap;gap:8px}.skill{border:1px solid var(--green);background:var(--green);color:white;border-radius:999px;padding:8px 13px;font:600 12px inherit;cursor:pointer}.skill.secondary{background:white;color:var(--green)}.overview{font-size:14px;line-height:1.65;margin:0}.readiness{display:flex;align-items:flex-start;gap:14px}.pill{font-size:14px;font-weight:800;padding:8px 14px;border-radius:999px;white-space:nowrap}.pill.proceed{background:#e4efe6;color:#256634}.pill.modify,.pill.easy{background:#f4ebc9;color:#7b6219}.pill.rest,.pill.escalate{background:#f5ded7;color:#8d3d28}.reason{font-size:13px}.evidence{font-size:11px;color:var(--muted);margin-top:4px}.chart{min-height:220px;width:100%;display:block}.empty{display:grid;place-items:center;height:190px;color:var(--muted);font-size:13px;border:1px dashed var(--line);border-radius:10px;background:#fbfcfa}.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:11px;color:var(--muted);margin-top:6px}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px}.insights{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.insight{border-left:3px solid var(--green);padding-left:11px}.insight h3{font-size:13px;margin:0}.insight p{font-size:12px;color:var(--muted);margin:4px 0}.confidence{font-size:10px;text-transform:uppercase;letter-spacing:.06em;color:var(--green)}ul{list-style:none;padding:0;margin:0}.sessions li,.tips li{padding:9px 0;border-bottom:1px solid var(--line)}.sessions li:last-child,.tips li:last-child{border:0}.sessions li{display:grid;grid-template-columns:42px 1fr auto;gap:8px}.day{font-weight:750;color:var(--green)}.tag{font-size:10px;text-transform:uppercase;color:var(--muted)}.tips li{padding-left:16px;position:relative}.tips li:before{content:"›";position:absolute;left:1px;color:var(--gold);font-weight:800}.source{font-size:11px;border:1px solid var(--line);border-radius:999px;padding:5px 9px;background:var(--soft)}.source strong{color:var(--green)}.quality{display:grid;grid-template-columns:auto 1fr;gap:7px 12px;font-size:12px}.quality dt{color:var(--muted)}.quality dd{margin:0}.footer{font-size:11px;color:var(--muted);text-align:center;margin-top:20px}#toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,14px);background:var(--dark);color:white;border-radius:9px;padding:10px 15px;opacity:0;transition:.2s;pointer-events:none}#toast.show{opacity:1;transform:translate(-50%,0)}svg text{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:var(--muted);font-size:10px}.axis{stroke:var(--line);stroke-width:1}.line{fill:none;stroke-width:2.5}.point{stroke:white;stroke-width:1.5}@media(max-width:900px){.kpis{grid-template-columns:repeat(2,1fr)}.card,.span4,.span8{grid-column:span 12}.insights{grid-template-columns:1fr}.hero{grid-template-columns:auto 1fr}.phase{grid-column:1/-1;justify-self:start;text-align:left}}@media(max-width:520px){.wrap{padding:18px 12px 34px}.kpis{grid-template-columns:1fr 1fr}.hero{padding:21px 18px;gap:14px}.days{font-size:46px;min-width:64px}.event{font-size:17px}.kpi-value{font-size:23px}.sessions li{grid-template-columns:38px 1fr}.sessions .tag{display:none}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header><div><div class="eyebrow">VELOZENITH FOUNDATION</div><h1 id="title">Athlete OS</h1></div><div class="updated" id="updated"></div></header>
+  <section class="hero"><div><div class="days" id="days">—</div><div class="hero-label">days</div></div><div><div class="hero-label">next event</div><div class="event" id="event">Not set</div><div class="meta" id="eventMeta"></div></div><div class="phase"><div class="hero-label">current phase</div><div id="phase">Not set</div></div></section>
+  <section class="kpis" id="kpis"></section>
+  <section class="grid">
+    <article class="card span12"><h2>Your Codex skills</h2><div class="sub">Click to copy; paste into Codex</div><div class="skillbar" id="skills"></div></article>
+    <article class="card span8"><h2>Coach overview</h2><div class="sub">Evidence first, uncertainty visible</div><p class="overview" id="overview"></p></article>
+    <article class="card span4"><h2>Today</h2><div class="sub">Context, not medical clearance</div><div class="readiness"><span class="pill" id="call">—</span><div><div class="reason" id="reason"></div><div class="evidence" id="readinessEvidence"></div></div></div></article>
+    <article class="card"><h2>Training mix</h2><div class="sub">Minutes by sport/support mode</div><div id="mixChart"></div><div class="legend"><span><i class="dot" style="background:#31563a"></i>Skating</span><span><i class="dot" style="background:#c49a36"></i>Cycling</span><span><i class="dot" style="background:#a95638"></i>Strength</span><span><i class="dot" style="background:#94a49a"></i>Other</span></div></article>
+    <article class="card"><h2>Load and recovery context</h2><div class="sub">Session-RPE load and sleep trend</div><div id="loadChart"></div><div class="legend"><span><i class="dot" style="background:#31563a"></i>sRPE load</span><span><i class="dot" style="background:#c49a36"></i>Sleep hours</span></div></article>
+    <article class="card span12"><h2>Comparable skating sessions: HR vs speed</h2><div class="sub">Only compare similar sessions; exercise HR source is shown below</div><div id="hrChart"></div></article>
+    <article class="card span12"><h2>What the data shows</h2><div class="sub">Measured facts and coach interpretations</div><div class="insights" id="insights"></div></article>
+    <article class="card"><h2>This week</h2><div class="sub">Approved plan</div><ul class="sessions" id="sessions"></ul></article>
+    <article class="card"><h2>Current focus</h2><div class="sub">Small, actionable cues</div><ul class="tips" id="tips"></ul></article>
+    <article class="card span8"><h2>Data sources</h2><div class="sub">Role and freshness</div><div class="badges" id="sources"></div></article>
+    <article class="card span4"><h2>Data quality</h2><div class="sub">Before trusting a trend</div><dl class="quality" id="quality"></dl></article>
+  </section>
+  <div class="footer">Offline snapshot. Missing data stays missing. No credentials or precise routes belong in this file.</div>
+</main>
+<div id="toast"></div>
+<script>
+/* ============================================================
+   DATA — Codex replaces only this object in a dated snapshot.
+   Use null for unknown values. Every metric needs source/confidence.
+   Never place credentials, tokens, or exact private locations here.
+   ============================================================ */
+const DATA = {
+  athlete: "Your Athlete OS",
+  updated: "2026-09-11",
+  event: { name: "TODO — choose an event", date: null, format: null, phase: "Profile setup" },
+  readiness: { call: "easy", reason: "No recovery baseline is available yet.", evidence: "Complete the profile and add comparable trend data.", confidence: "low" },
+  coachOverview: "This starter snapshot contains no invented performance data. Import one verified source, confirm your profile, and then use the dashboard skill to create a dated personal version.",
+  skills: [
+    { label: "Import data", command: "$import-training-data" },
+    { label: "Plan my week", command: "$plan-my-week" },
+    { label: "Weekly review", command: "$weekly-review" },
+    { label: "Recovery check", command: "$recovery-check" },
+    { label: "Fuel & pace", command: "$fuel-and-pace" },
+    { label: "Daily brief", command: "$daily-brief" },
+    { label: "Update dashboard", command: "$update-dashboard", secondary: true }
+  ],
+  weeks: [],
+  comparableSessions: [],
+  insights: [
+    { headline: "No verified trend yet", detail: "Upload a Polar, Strava, watch, or historical export and approve the mapping before trends are calculated.", confidence: "confirmed absence" },
+    { headline: "Source roles are ready", detail: "Polar H10 can supply exercise HR; future passive and GPS sources remain separate until connected.", confidence: "architecture" },
+    { headline: "Skating stays primary", detail: "The plan distinguishes starts, speed, speed endurance, technique, strength, and aerobic support.", confidence: "confirmed design" }
+  ],
+  thisWeek: [],
+  tips: ["Finish the profile interview before accepting a training plan.", "Import one source at a time so duplicate sessions stay visible.", "Use RPE and technique notes alongside device numbers."],
+  sources: [
+    { name: "Polar H10", role: "exercise HR", status: "owned; recordings not imported" },
+    { name: "Strava", role: "secondary activities", status: "not connected" },
+    { name: "Fitbit Air", role: "future passive/recovery", status: "future" },
+    { name: "Watch/GPS", role: "future GPS/laps/sensors", status: "not chosen" }
+  ],
+  quality: { coverage: "No imported range", duplicates: "Not assessed", missing: "Profile and session data", lastValidation: "Not run" }
+};
+
+const $=id=>document.getElementById(id); const esc=v=>String(v??"").replace(/[&<>'"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","'":"&#39;",'"':"&quot;"}[c]));
+const finite=v=>Number.isFinite(v); const display=(v,digits=0)=>finite(v)?Number(v).toLocaleString(undefined,{maximumFractionDigits:digits}):"—";
+$("title").textContent=DATA.athlete; $("updated").textContent=`Updated ${DATA.updated}`; $("event").textContent=DATA.event.name; $("phase").textContent=DATA.event.phase||"Not set";
+let days=null; if(DATA.event.date){const target=new Date(`${DATA.event.date}T12:00:00`); if(!Number.isNaN(target.valueOf()))days=Math.max(0,Math.ceil((target-new Date())/86400000));}
+$("days").textContent=days??"—"; $("eventMeta").textContent=[DATA.event.format,DATA.event.date].filter(Boolean).join(" · ")||"Date and format not set";
+
+const last=DATA.weeks.at(-1)||{}; const previous=DATA.weeks.at(-2)||{}; const sumKnown=values=>values.some(finite)?values.filter(finite).reduce((a,b)=>a+b,0):null; const totalMin=sumKnown([last.skatingMin,last.cyclingMin,last.strengthMin,last.otherMin]); const previousTotalMin=sumKnown([previous.skatingMin,previous.cyclingMin,previous.strengthMin,previous.otherMin]); const lastBenchmark=DATA.comparableSessions.at(-1)||{};
+const delta=(a,b,unit)=>finite(a)&&finite(b)?`${a>=b?"▲":"▼"} ${display(Math.abs(a-b),1)} ${unit} vs prior week`:"No comparable prior week";
+const kpis=[
+  ["Skating time",last.skatingMin,"min",delta(last.skatingMin,previous.skatingMin,"min")],
+  ["Total training",totalMin,"min",delta(totalMin,previousTotalMin,"min")],
+  ["sRPE load",last.srpeLoad,"AU",delta(last.srpeLoad,previous.srpeLoad,"AU")],
+  ["Comparable speed",lastBenchmark.speedKmh,"km/h",lastBenchmark.source?`${lastBenchmark.source} · ${lastBenchmark.confidence||"confidence unknown"}`:"No comparable session"]
+];
+$("kpis").innerHTML=kpis.map(k=>`<div class="kpi"><div class="kpi-label">${esc(k[0])}</div><div class="kpi-value">${display(k[1],1)}<span class="unit">${esc(k[2])}</span></div><div class="kpi-note">${esc(k[3])}</div></div>`).join("");
+
+$("overview").textContent=DATA.coachOverview; const call=DATA.readiness.call||"easy"; $("call").textContent=call.toUpperCase(); $("call").classList.add(call); $("reason").textContent=DATA.readiness.reason; $("readinessEvidence").textContent=`${DATA.readiness.evidence} · confidence: ${DATA.readiness.confidence}`;
+$("skills").innerHTML=DATA.skills.map((s,i)=>`<button class="skill ${s.secondary?"secondary":""}" data-index="${i}">${esc(s.label)}</button>`).join("");
+$("skills").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const value=DATA.skills[Number(b.dataset.index)].command;const copy=navigator.clipboard?.writeText(value);if(!copy){const t=document.createElement("textarea");t.value=value;document.body.append(t);t.select();document.execCommand("copy");t.remove()}const toast=$("toast");toast.textContent=`Copied ${value}`;toast.classList.add("show");setTimeout(()=>toast.classList.remove("show"),1800)});
+$("insights").innerHTML=DATA.insights.map(x=>`<div class="insight"><h3>${esc(x.headline)}</h3><p>${esc(x.detail)}</p><div class="confidence">${esc(x.confidence||"confidence not set")}</div></div>`).join("");
+$("sessions").innerHTML=DATA.thisWeek.length?DATA.thisWeek.map(s=>`<li><span class="day">${esc(s.day)}</span><span>${esc(s.session)}</span><span class="tag">${esc(s.intent||"")}</span></li>`).join(""):`<li class="meta">No approved weekly plan yet.</li>`;
+$("tips").innerHTML=DATA.tips.map(t=>`<li>${esc(t)}</li>`).join(""); $("sources").innerHTML=DATA.sources.map(s=>`<span class="source"><strong>${esc(s.name)}</strong> · ${esc(s.role)} · ${esc(s.status)}</span>`).join("");
+$("quality").innerHTML=Object.entries(DATA.quality).map(([k,v])=>`<dt>${esc(k.replace(/([A-Z])/g," $1"))}</dt><dd>${esc(v)}</dd>`).join("");
+
+function frame(width=520,height=220){return {width,height,left:42,right:12,top:14,bottom:30,plotW:width-54,plotH:height-44};}
+function empty(target,message){$(target).innerHTML=`<div class="empty">${esc(message)}</div>`;}
+function stackedBars(target,rows){if(!rows.length)return empty(target,"No weekly training data yet");const f=frame(),keys=[["skatingMin","#31563a"],["cyclingMin","#c49a36"],["strengthMin","#a95638"],["otherMin","#94a49a"]],max=Math.max(1,...rows.map(r=>keys.reduce((a,[k])=>a+(finite(r[k])?r[k]:0),0)));const slot=f.plotW/rows.length,bw=Math.min(34,slot*.62);let svg=`<svg class="chart" viewBox="0 0 ${f.width} ${f.height}" role="img" aria-label="Weekly training minutes"><line class="axis" x1="${f.left}" y1="${f.top+f.plotH}" x2="${f.width-f.right}" y2="${f.top+f.plotH}"/>`;rows.forEach((r,i)=>{let y=f.top+f.plotH;keys.forEach(([k,c])=>{const v=finite(r[k])?r[k]:0,h=v/max*f.plotH;y-=h;svg+=`<rect x="${f.left+i*slot+(slot-bw)/2}" y="${y}" width="${bw}" height="${h}" rx="2" fill="${c}"/>`});svg+=`<text text-anchor="middle" x="${f.left+i*slot+slot/2}" y="${f.height-10}">${esc(r.label)}</text>`});svg+=`</svg>`;$(target).innerHTML=svg;}
+function twoLines(target,rows){const valid=rows.filter(r=>finite(r.srpeLoad)||finite(r.sleepHours));if(!valid.length)return empty(target,"No comparable load or sleep data yet");const f=frame(),x=i=>f.left+(valid.length===1?f.plotW/2:i*f.plotW/(valid.length-1)),maxLoad=Math.max(1,...valid.map(r=>r.srpeLoad||0)),minSleep=Math.min(...valid.filter(r=>finite(r.sleepHours)).map(r=>r.sleepHours),6),maxSleep=Math.max(...valid.filter(r=>finite(r.sleepHours)).map(r=>r.sleepHours),9);const yLoad=v=>f.top+f.plotH-(v/maxLoad*f.plotH),ySleep=v=>f.top+f.plotH-((v-minSleep)/(Math.max(.5,maxSleep-minSleep))*f.plotH);const path=(key,y)=>valid.map((r,i)=>finite(r[key])?`${i?"L":"M"}${x(i)},${y(r[key])}`:"").join(" ");let svg=`<svg class="chart" viewBox="0 0 ${f.width} ${f.height}" role="img" aria-label="Load and sleep trend"><line class="axis" x1="${f.left}" y1="${f.top+f.plotH}" x2="${f.width-f.right}" y2="${f.top+f.plotH}"/><path class="line" d="${path("srpeLoad",yLoad)}" stroke="#31563a"/><path class="line" d="${path("sleepHours",ySleep)}" stroke="#c49a36"/>`;valid.forEach((r,i)=>{svg+=`<text text-anchor="middle" x="${x(i)}" y="${f.height-10}">${esc(r.label)}</text>`});svg+=`</svg>`;$(target).innerHTML=svg;}
+function hrSpeed(target,rows){const valid=rows.filter(r=>finite(r.avgHr)||finite(r.speedKmh));if(!valid.length)return empty(target,"No like-for-like skating sessions available yet");const f=frame(1050,230),x=i=>f.left+(valid.length===1?f.plotW/2:i*f.plotW/(valid.length-1)),hrs=valid.filter(r=>finite(r.avgHr)).map(r=>r.avgHr),speeds=valid.filter(r=>finite(r.speedKmh)).map(r=>r.speedKmh),minHr=Math.min(...hrs,100)-5,maxHr=Math.max(...hrs,180)+5,minSp=Math.min(...speeds,0),maxSp=Math.max(...speeds,40),y=(v,min,max)=>f.top+f.plotH-((v-min)/(Math.max(1,max-min))*f.plotH),path=(key,min,max)=>valid.map((r,i)=>finite(r[key])?`${i?"L":"M"}${x(i)},${y(r[key],min,max)}`:"").join(" ");let svg=`<svg class="chart" viewBox="0 0 ${f.width} ${f.height}" role="img" aria-label="Heart rate and speed in comparable sessions"><line class="axis" x1="${f.left}" y1="${f.top+f.plotH}" x2="${f.width-f.right}" y2="${f.top+f.plotH}"/><path class="line" d="${path("avgHr",minHr,maxHr)}" stroke="#a95638"/><path class="line" d="${path("speedKmh",minSp,maxSp)}" stroke="#31563a"/>`;valid.forEach((r,i)=>{svg+=`<text text-anchor="middle" x="${x(i)}" y="${f.height-10}">${esc(r.label)}</text>`});svg+=`</svg><div class="legend"><span><i class="dot" style="background:#a95638"></i>Average HR bpm</span><span><i class="dot" style="background:#31563a"></i>Speed km/h</span></div>`;$(target).innerHTML=svg;}
+stackedBars("mixChart",DATA.weeks);twoLines("loadChart",DATA.weeks);hrSpeed("hrChart",DATA.comparableSessions);
+</script>
+</body>
+</html>
