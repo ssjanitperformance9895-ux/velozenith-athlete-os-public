@@ -35,6 +35,15 @@ Open <http://127.0.0.1:8787>. No package installation, API key or external servi
 - Source preparation and Codex coaching requests using the existing repository skills.
 - Beginner guide and clickable project map inside the app.
 
+## Project status and feedback
+
+- [Public development roadmap](docs/ROADMAP.md)
+- [Feedback and contribution guidance](CONTRIBUTING.md)
+- [Security guidance](SECURITY.md)
+- [Changelog](CHANGELOG.md)
+
+The automated test workflow is available in [Actions](./actions/workflows/test.yml). Please use synthetic data when reporting issues.
+
 ## What comes later
 
 Vendor export parsing, actual OAuth/API sync, reconciliation of cross-app duplicates, measured analytics, automatic AI coaching inside the app, remote phone access and scheduled email require separate implementation and validation. The app never labels an unconfigured source connected. Personal training prescriptions need current safety/schedule inputs and profile review.
