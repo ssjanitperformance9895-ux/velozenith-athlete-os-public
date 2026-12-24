@@ -6,4 +6,4 @@
 - Includes manual sessions, study, recovery, plans, reviews, race notes, context records, JSON export, and SQLite persistence.
 - Added GitHub Actions local-app checks, feedback templates, security guidance and a release roadmap.
 - Vendor integration, measured analytics, restore workflows and fully validated packaging remain pending.
-- Public source availability does not grant an open-source license.
+- Added the MIT license for original project material and preserved third-party license notices.

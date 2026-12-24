@@ -16,7 +16,7 @@ The source course covers profile setup, Strava, planning, coaching philosophy, r
 | Daily brief / email | Local request workflow, original course | Optional authorized send-only integration and scheduling |
 | Phone / anywhere | Responsive layout | Verified private remote access; current app runs locally only |
 | Project map | App map and linked course documents | Optional Obsidian walkthrough |
-| GitHub | Public source snapshot, separate private personal workspace | Document license decision, publish reviewed releases and triage feedback |
+| GitHub | Public source snapshot, separate private personal workspace | Publish reviewed releases and triage feedback |
 
 ## Stability gates
 
@@ -33,7 +33,7 @@ Until these pass, the product is an alpha. API-dependent work can wait; independ
 
 ### 0.1 — Make the alpha reproducible
 - [x] Publish clean source, setup instructions and local test workflow.
-- [ ] Select a public reuse license and document its terms.
+- [x] Select a public reuse license and document its terms (MIT for original project material).
 - [ ] Provide screenshots of the app using synthetic records only.
 - [ ] Verify fresh installs on macOS and Linux; document Windows support separately.
 - [ ] Collect reproducible bug reports and usability feedback.

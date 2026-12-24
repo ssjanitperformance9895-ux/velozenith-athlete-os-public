@@ -18,4 +18,4 @@ Keep the server on loopback. Stop it after testing and keep personal data out of
 
 ## Project status
 
-Check [the roadmap](docs/ROADMAP.md) before proposing substantial features. A reuse license has not yet been granted, so feedback and suggestions are welcome, but permission to distribute or reuse the project is not implied. The maintainer will confirm contribution and reuse terms before accepting code contributions.
+Check [the roadmap](docs/ROADMAP.md) before proposing substantial features. Original project material is available under the [MIT license](LICENSE). Code contributions must be your own work or compatible with the project's license; retain third-party notices and identify any separately licensed material. The maintainer reviews contributions before merging.

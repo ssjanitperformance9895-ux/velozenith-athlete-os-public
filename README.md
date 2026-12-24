@@ -1,10 +1,10 @@
 # Velozenith — Athlete OS
 
-A local-first workspace for training, study, recovery and athlete performance. This public source snapshot is an **alpha**: integrations and measured analytics are still in development. No open-source license has been granted yet.
+A local-first workspace for training, study, recovery and athlete performance. This public source snapshot is an **alpha**: integrations and measured analytics are still in development. Original project material is licensed under [MIT](LICENSE); see [third-party notices](THIRD_PARTY_NOTICES.md) for separately licensed material.
 
 ## Get the source
 
-Clone the repository or download [the complete alpha source ZIP](./velozenith-athlete-os-source.zip) and extract it. All source files are available to browse in this repository.
+Clone the repository or download [the current source ZIP](https://github.com/ssjanitperformance9895-ux/velozenith-athlete-os-public/archive/refs/heads/main.zip) and extract it. All source files are available to browse in this repository.
 
 ```sh
 git clone https://github.com/ssjanitperformance9895-ux/velozenith-athlete-os-public.git
@@ -41,6 +41,7 @@ Open <http://127.0.0.1:8787>. No package installation, API key or external servi
 - [Feedback and contribution guidance](CONTRIBUTING.md)
 - [Security guidance](SECURITY.md)
 - [Changelog](CHANGELOG.md)
+- [MIT license](LICENSE) and [third-party notices](THIRD_PARTY_NOTICES.md)
 
 The automated test workflow is available in [Actions](./actions/workflows/test.yml). Please use synthetic data when reporting issues.
 
