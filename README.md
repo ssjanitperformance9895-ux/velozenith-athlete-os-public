@@ -4,7 +4,14 @@ A local-first workspace for training, study, recovery and athlete performance. T
 
 ## Get the source
 
-For this alpha snapshot, download [velozenith-athlete-os-source.zip](./velozenith-athlete-os-source.zip) from the repository and extract it. The archive contains the complete project tree; the top-level files are also available for browsing. Run the following commands from the extracted folder.
+Clone the repository or download [the complete alpha source ZIP](./velozenith-athlete-os-source.zip) and extract it. All source files are available to browse in this repository.
+
+```sh
+git clone https://github.com/ssjanitperformance9895-ux/velozenith-athlete-os-public.git
+cd velozenith-athlete-os-public
+```
+
+Run the following commands from the cloned or extracted folder.
 
 ## Open the app
 
