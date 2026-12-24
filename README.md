@@ -2,6 +2,10 @@
 
 A local-first workspace for training, study, recovery and athlete performance. This public source snapshot is an **alpha**: integrations and measured analytics are still in development. No open-source license has been granted yet.
 
+## Get the source
+
+For this alpha snapshot, download [velozenith-athlete-os-source.zip](./velozenith-athlete-os-source.zip) from the repository and extract it. The archive contains the complete project tree; the top-level files are also available for browsing. Run the following commands from the extracted folder.
+
 ## Open the app
 
 On macOS, double-click `Start.command`. Leave its Terminal window running. If macOS does not open it, ask Codex to start the app; do not change system security settings.
